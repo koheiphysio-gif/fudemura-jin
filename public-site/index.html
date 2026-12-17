@@ -895,6 +895,11 @@
     q("#present-link").style.display = "";
     q("#present-wait").style.display = "none";
     q("#present-link").prepend(link("chip chip-main", "Amazonで見る"));
+    var preview = document.createElement("a");
+    preview.href = "/nyuin-rehab/";
+    preview.className = "chip";
+    preview.textContent = "作品サイトで無料試し読み";
+    q("#present-link").append(preview);
     q('#present-link a[href^="downloads/"]').className = "chip";
     q("#book-11 .vol-no").textContent = "新刊";
     var cover = q("#book-11 .card-cover");
