@@ -761,12 +761,6 @@
               <p id="present">読者プレゼント「家族のリハビリ段取り＆質問シート」（PDF・全4ページ）：1枚マップ、面談の質問チェックリスト、家屋調査の写真ガイドと役割分担シートの3点セットです。</p>
               <p id="present-wait">読者プレゼントは、12月22日の発売日に公開します。</p>
               <div class="card-links" id="present-link" style="display:none"><a class="chip chip-main" href="downloads/nyuin-rehab-sheet.pdf" target="_blank" rel="noopener">読者プレゼントPDFを受け取る</a></div>
-              <script>
-                if (Date.now() >= Date.parse("2026-12-22T00:00:00+09:00")) {
-                  document.getElementById("present-link").style.display = "";
-                  document.getElementById("present-wait").style.display = "none";
-                }
-              </script>
             </div>
           </article>
         </div>
@@ -881,5 +875,40 @@
       <p class="copy">© 2026 筆村ジン</p>
     </div>
   </footer>
+  <script>
+  // 発売日（2026-12-22 0:00 日本時間）に「準備中」から「新刊」へ切り替える
+  (function () {
+    if (Date.now() < Date.parse("2026-12-22T00:00:00+09:00")) return;
+    var url = "https://www.amazon.co.jp/dp/B0HTM7M3S1";
+    var q = function (sel) { return document.querySelector(sel); };
+    var link = function (cls, text) {
+      var a = document.createElement("a");
+      a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+      a.className = cls; if (text) a.textContent = text;
+      return a;
+    };
+    var swap = function (sel, from, to) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        el.innerHTML = el.innerHTML.replace(from, to);
+      });
+    };
+    q("#present-link").style.display = "";
+    q("#present-wait").style.display = "none";
+    q("#present-link").prepend(link("chip chip-main", "Amazonで見る"));
+    q('#present-link a[href^="downloads/"]').className = "chip";
+    q("#book-11 .vol-no").textContent = "新刊";
+    var cover = q("#book-11 .card-cover");
+    var a = link(cover.className);
+    a.append.apply(a, Array.from(cover.childNodes));
+    cover.replaceWith(a);
+    var news = q('.news a[href="#book-11"]');
+    news.closest(".news-item").querySelector(".news-tag").textContent = "新刊";
+    news.textContent = "『親が脳梗塞で入院したら』を発売しました。読者プレゼントの「家族のリハビリ段取り＆質問シート」も公開しています";
+    swap('a[href="#nyuin"] small', "発売準備中", "1冊");
+    swap(".num", /^10</, "11<");
+    swap("p", "5つのテーマで10冊", "5つのテーマで11冊");
+    swap("li", "11月までに10冊", "12月までに11冊");
+  })();
+  </script>
 </body>
 </html>
