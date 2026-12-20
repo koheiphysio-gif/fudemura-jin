@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>読者プレゼント｜親が転んで骨折したら｜筆村ジン</title>
+<style>
+  body { margin: 0; background: #f2f8f6; color: #1f2933; line-height: 1.7;
+         font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic", "Yu Gothic", sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  .card { background: #fff; border: 2px solid #8fc0b7; border-radius: 16px; padding: 1.5rem; }
+  .pill { display: inline-block; background: #ffe259; color: #123663; font-weight: 800;
+          font-size: .85rem; padding: .15rem .8rem; border-radius: 999px; }
+  h1 { color: #123663; font-size: 1.4rem; line-height: 1.45; }
+  label { display: block; font-weight: 800; color: #145a52; margin-bottom: .4rem; }
+  input, button, .dl { box-sizing: border-box; width: 100%; font-size: 1.1rem; border-radius: 10px; padding: .8rem 1rem; }
+  input { border: 2px solid #9fb3c8; margin-bottom: .8rem; }
+  button, .dl { border: 0; background: #167367; color: #fff; font-weight: 800; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  .dl { display: block; text-align: center; text-decoration: none; }
+  #msg { min-height: 1.7em; color: #a12622; font-weight: 700; }
+  .note { font-size: .85rem; color: #52606d; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <span class="pill">読者限定プレゼント</span>
+    <h1>『親が転んで骨折したら』<br>実家の転倒ハザード＆<br>退院前質問シート（PDF・全4ページ）</h1>
+    <form id="form">
+      <label for="pass">本の巻末にある合言葉を入力してください</label>
+      <input id="pass" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" required>
+      <button id="btn" type="submit">シートを受け取る</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <div id="done" hidden>
+      <p>合言葉を確認できました。</p>
+      <a class="dl" id="dl" download="転倒ハザード＆退院前質問シート.pdf">PDFをダウンロード</a>
+    </div>
+    <p class="note">合言葉は、本の最後の「読者プレゼント」ページに載っています。</p>
+  </div>
+  <p class="note"><a href="/">筆村ジン公式サイトへ</a></p>
+</main>
+<noscript><p>受け取りにはJavaScriptを有効にしてください。</p></noscript>
+<script>
+  const $ = (id) => document.getElementById(id);
+  $("form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    // 全角・大文字・空白の違いは吸収する
+    const pass = $("pass").value.normalize("NFKC").toLowerCase().replace(/\s/g, "");
+    const msg = $("msg");
+    msg.textContent = "確認しています…";
+    $("btn").disabled = true;
+    try {
+      const res = await fetch("sheet.bin");
+      if (!res.ok) throw new Error("fetch");
+      const buf = new Uint8Array(await res.arrayBuffer());
+      const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+      const key = await crypto.subtle.deriveKey(
+        { name: "PBKDF2", salt: buf.slice(0, 16), iterations: 600000, hash: "SHA-256" },
+        base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      const pdf = await crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.slice(16, 28) }, key, buf.slice(28));
+      $("dl").href = URL.createObjectURL(new Blob([pdf], { type: "application/pdf" }));
+      $("form").hidden = true;
+      $("done").hidden = false;
+      msg.textContent = "";
+    } catch (err) {
+      msg.textContent = err.name === "OperationError"
+        ? "合言葉が違います。本の巻末をもう一度ご確認ください。"
+        : "読み込めませんでした。通信環境を確認して、もう一度お試しください。";
+      $("btn").disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
