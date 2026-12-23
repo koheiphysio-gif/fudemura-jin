@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="ja">
-<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>親が転んで骨折したら｜家族のためのリハビリと転びにくい家づくり｜筆村ジン</title>
 <meta name="description" content="一人暮らしの母が自宅で転倒・骨折。痛み、退院後の迷い、夜の動線、住宅改修の事前申請まで、全9話のフルカラー漫画で追う家族のリハビリ。理学療法士・筆村ジン著。">
 <meta property="og:type" content="book">
@@ -12,697 +11,169 @@
 <meta property="og:url" content="https://fudemura-jin.netlify.app/korobi-manga/">
 <link rel="canonical" href="https://fudemura-jin.netlify.app/korobi-manga/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-    /* 筆村ジン公式 デザインシステム CSS */
-    :root {
-      --blue: #2c78b8;
-      --blue-deep: #1c4a72;
-      --sky: #eaf3fa;
-      --sky-2: #d6e8f5;
-      --green: #4f9a5e;
-      --green-soft: #edf6ee;
-      --sun: #f3b843;
-      --rank-bg: #fffbef;
-      --rank-border: #f3dc9c;
-      --rank-text: #8a5a00;
-      --marker: #fbe3a6;
-      --ink: #26313b;
-      --sub: #5b6773;
-      --line: #dde5ec;
-      --bg: #ffffff;
-      --bg-2: #f6f9fb;
-      --radius: 20px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    [id] { scroll-margin-top: 90px; }
-    body {
-      color: var(--ink);
-      background: var(--bg);
-      font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
-      font-size: 16px;
-      line-height: 1.9;
-      letter-spacing: .03em;
-    }
-    img { max-width: 100%; height: auto; display: block; }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(1080px, 100%); margin: 0 auto; padding: 0 24px; }
-    .round { font-family: "Zen Maru Gothic", sans-serif; }
-
-    /* ヘッダー */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, .95);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
-    }
-    .header .wrap {
-      height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-    .logo-name {
-      position: relative;
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-weight: 700;
-      font-size: 22px;
-      letter-spacing: .14em;
-      line-height: 1;
-      padding-bottom: 6px;
-    }
-    .logo-name::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: .14em;
-      bottom: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--blue) 0 62%, var(--green) 62% 100%);
-    }
-    .logo-role {
-      font-size: 11px;
-      color: var(--sub);
-      letter-spacing: .08em;
-      line-height: 1.4;
-      padding-left: 14px;
-      border-left: 1px solid var(--line);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .nav a:hover { color: var(--blue); }
-    .nav-btn {
-      padding: 9px 22px;
-      border-radius: 999px;
-      background: var(--blue);
-      color: #fff !important;
-      transition: background .2s;
-    }
-    .nav-btn:hover { background: var(--blue-deep); }
-
-    /* ボタンスタイル */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 15px 32px;
-      border-radius: 999px;
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-weight: 700;
-      font-size: 16px;
-      transition: transform .2s, background .2s, box-shadow .2s;
-      cursor: pointer;
-    }
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(28, 74, 114, .18);
-    }
-    .btn-amazon {
-      background: #ff9900;
-      color: #111;
-      box-shadow: 0 4px 14px rgba(255, 153, 0, .3);
-    }
-    .btn-amazon:hover { background: #f08c00; color: #000; }
-    .btn-blue {
-      background: var(--blue);
-      color: #fff;
-    }
-    .btn-blue:hover { background: var(--blue-deep); }
-    .btn-line {
-      background: #fff;
-      color: var(--blue-deep);
-      border: 1.5px solid var(--blue);
-    }
-    .btn-sm {
-      padding: 8px 18px;
-      font-size: 13px;
-    }
-
-    /* 吹き出し（マンガ要素） */
-    .bubble {
-      position: relative;
-      display: inline-block;
-      background: #fff;
-      border: 2px solid var(--ink);
-      border-radius: 22px;
-      padding: 8px 18px;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-    .bubble::after {
-      content: "";
-      position: absolute;
-      left: 28px;
-      bottom: -11px;
-      width: 14px;
-      height: 14px;
-      background: #fff;
-      border-right: 2px solid var(--ink);
-      border-bottom: 2px solid var(--ink);
-      transform: skewX(25deg) rotate(45deg);
-    }
-
-    /* 蛍光ペン風マーカー */
-    em.marker {
-      font-style: normal;
-      color: var(--ink);
-      background: linear-gradient(transparent 65%, var(--marker) 65%);
-      padding: 0 2px;
-    }
-
-    /* ヒーロー (FV) */
-    .hero {
-      position: relative;
-      overflow: hidden;
-      background: linear-gradient(180deg, var(--sky) 0%, #fff 100%);
-      padding: 64px 0 80px;
-    }
-    .hero .wrap {
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 48px;
-      align-items: center;
-    }
-    .hero-content {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-    .hero-bubble {
-      margin-bottom: 20px;
-    }
-    .hero-title {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: clamp(28px, 3.8vw, 42px);
-      line-height: 1.45;
-      letter-spacing: .05em;
-      margin-bottom: 18px;
-      color: var(--blue-deep);
-    }
-    .hero-subtitle {
-      font-size: 17px;
-      color: var(--sub);
-      line-height: 1.8;
-      margin-bottom: 28px;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .badge-rank {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--rank-bg);
-      border: 1px solid var(--rank-border);
-      color: var(--rank-text);
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .badge-green {
-      display: inline-block;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--green-soft);
-      color: var(--green);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    /* 書影エリア */
-    .hero-visual {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-    }
-    .book-cover-wrap {
-      position: relative;
-      transition: transform .3s ease;
-    }
-    .book-cover-wrap:hover {
-      transform: translateY(-8px);
-    }
-    .book-cover-img {
-      width: 280px;
-      border-radius: 12px;
-      box-shadow: 0 20px 40px rgba(28, 74, 114, .25);
-    }
-    .hero-koma-note {
-      position: absolute;
-      right: -10px;
-      bottom: -15px;
-      background: #fff;
-      border: 2px solid var(--ink);
-      border-radius: 16px;
-      padding: 10px 16px;
-      box-shadow: 4px 4px 0 var(--sky-2);
-      font-size: 12px;
-      line-height: 1.5;
-      font-weight: 700;
-    }
-
-    /* お知らせ・実績帯 */
-    .banner {
-      background: #fff;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      padding: 16px 0;
-      font-size: 14px;
-    }
-    .banner .wrap {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .banner-tag {
-      padding: 3px 12px;
-      border-radius: 6px;
-      background: var(--green);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      flex-shrink: 0;
-    }
-
-    /* セクション共通 */
-    section { padding: 88px 0; }
-    .sec-head {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-    .sec-head h2 {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: clamp(24px, 3vw, 32px);
-      letter-spacing: .08em;
-      color: var(--blue-deep);
-    }
-    .sec-head h2::after {
-      content: "";
-      display: block;
-      width: 56px;
-      height: 4px;
-      margin: 16px auto 0;
-      border-radius: 4px;
-      background: linear-gradient(90deg, var(--blue) 50%, var(--green) 50%);
-    }
-    .sec-head p {
-      margin-top: 14px;
-      color: var(--sub);
-      font-size: 15px;
-    }
-
-    /* 悩み・共感セクション */
-    .problem { background: var(--bg-2); }
-    .problem-cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-    .problem-card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 28px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .problem-icon {
-      font-size: 28px;
-    }
-    .problem-title {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: 18px;
-      color: var(--ink);
-    }
-    .problem-desc {
-      color: var(--sub);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    /* 本書の特徴 */
-    .features { background: #fff; }
-    .features-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-    .feature-card {
-      border-radius: var(--radius);
-      border: 1px solid var(--line);
-      background: #fff;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-    .feature-header {
-      padding: 24px;
-      background: var(--sky);
-      text-align: center;
-    }
-    .feature-card:nth-child(2) .feature-header { background: var(--green-soft); }
-    .feature-card:nth-child(3) .feature-header { background: #fff5e8; }
-    .feature-num {
-      display: inline-block;
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--blue);
-      margin-bottom: 6px;
-    }
-    .feature-card:nth-child(2) .feature-num { color: var(--green); }
-    .feature-card:nth-child(3) .feature-num { color: #d97706; }
-    .feature-h3 {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: 19px;
-      line-height: 1.5;
-    }
-    .feature-body {
-      padding: 24px;
-      color: var(--sub);
-      font-size: 14px;
-      line-height: 1.85;
-    }
-
-    /* マンガコマ枠（立ち読み・抜粋） */
-    .manga-sample { background: var(--green-soft); }
-    .manga-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-    .koma {
-      margin: 0;
-      border: 3px solid var(--ink);
-      background: #fff;
-      padding: 0;
-      box-shadow: 8px 8px 0 var(--sky-2);
-      border-radius: 4px;
-      overflow: hidden;
-    }
-    .koma figcaption {
-      padding: 10px 14px;
-      border-top: 3px solid var(--ink);
-      font-size: 13px;
-      line-height: 1.6;
-      color: var(--sub);
-      background: #fff;
-    }
-
-    /* 目次・章立て */
-    .toc { background: #fff; }
-    .toc-box {
-      max-width: 800px;
-      margin: 0 auto;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 36px 40px;
-      background: var(--bg-2);
-    }
-    .toc-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .toc-item {
-      display: flex;
-      align-items: baseline;
-      gap: 16px;
-      padding-bottom: 14px;
-      border-bottom: 1px dashed var(--line);
-    }
-    .toc-item:last-child { border-bottom: none; padding-bottom: 0; }
-    .toc-chap {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--blue);
-      flex-shrink: 0;
-    }
-    .toc-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    /* 著者紹介 */
-    .author { background: var(--bg-2); }
-    .author-card {
-      display: grid;
-      grid-template-columns: 240px 1fr;
-      gap: 48px;
-      align-items: center;
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      padding: 44px;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .author-img {
-      border-radius: 50%;
-      border: 6px solid var(--sky);
-      aspect-ratio: 1;
-      object-fit: cover;
-      margin: 0 auto;
-      width: 180px;
-    }
-    .author-name {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: 26px;
-      margin-bottom: 6px;
-    }
-    .author-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 16px;
-      list-style: none;
-    }
-    .author-tags li {
-      padding: 3px 12px;
-      border-radius: 999px;
-      background: var(--sky);
-      color: var(--blue-deep);
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .author-bio {
-      color: var(--sub);
-      font-size: 14px;
-      line-height: 1.85;
-      margin-bottom: 16px;
-    }
-    .author-link {
-      color: var(--blue);
-      font-weight: 700;
-      font-size: 14px;
-    }
-    .author-link:hover { text-decoration: underline; }
-
-    /* クロージングCTA */
-    .cta-sec {
-      background: linear-gradient(135deg, var(--blue-deep) 0%, var(--blue) 100%);
-      color: #fff;
-      text-align: center;
-      padding: 80px 0;
-    }
-    .cta-sec h2 {
-      font-family: "Zen Maru Gothic", sans-serif;
-      font-size: clamp(24px, 3.5vw, 36px);
-      margin-bottom: 16px;
-      line-height: 1.5;
-    }
-    .cta-sec p {
-      font-size: 16px;
-      opacity: .9;
-      margin-bottom: 32px;
-    }
-    .spec-table {
-      max-width: 520px;
-      margin: 0 auto 36px;
-      font-size: 13px;
-      text-align: left;
-      border-collapse: collapse;
-      width: 100%;
-      background: rgba(255, 255, 255, .1);
-      border-radius: 12px;
-      overflow: hidden;
-    }
-    .spec-table th, .spec-table td {
-      padding: 10px 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, .15);
-    }
-    .spec-table th { width: 35%; opacity: .8; font-weight: 400; }
-    .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: none; }
-
-    /* フッター */
-    .footer {
-      background: #15334e;
-      color: #dfeaf3;
-      padding: 40px 0 24px;
-      font-size: 13px;
-      text-align: center;
-    }
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      margin-bottom: 16px;
-    }
-    .footer a:hover { text-decoration: underline; }
-    .copyright { opacity: .7; font-size: 12px; }
-
-    /* レスポンシブ対応 */
-    @media (max-width: 860px) {
-      .header .nav a:not(.nav-btn) { display: none; }
-      .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
-      .hero-content { align-items: center; text-align: center; }
-      .hero-actions { justify-content: center; }
-      .hero-badges { justify-content: center; }
-      .problem-cards, .features-list, .manga-grid { grid-template-columns: 1fr; }
-      .author-card { grid-template-columns: 1fr; text-align: center; }
-      .author-tags { justify-content: center; }
-    }
-  
-    .btn-disabled{background:#e4e9ee;color:#5b6773;cursor:default;box-shadow:none}
-    .btn-disabled:hover{transform:none;box-shadow:none;background:#e4e9ee;color:#5b6773}
-    .manga-grid{grid-template-columns:repeat(4,1fr);gap:24px}
-    .koma img{width:100%}
-    .explain{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;margin-top:56px}
-    .explain h3{font-family:"Zen Maru Gothic",sans-serif;font-size:22px;color:var(--blue-deep);margin-bottom:12px}
-    .explain p{color:var(--sub);font-size:15px}
-    .note{font-size:12px;color:var(--sub);margin-top:24px;text-align:center}
-    .toc-list .toc-chap{min-width:3.6em}
-    @media (max-width:860px){.manga-grid{grid-template-columns:1fr 1fr}.explain{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+:root{--ink:#193653;--teal:#13796d;--cream:#fffcf3;--orange:#cb4b24}
+body{margin:0;color:var(--ink);font-family:"Hiragino Sans","Yu Gothic",sans-serif;line-height:2;overflow-wrap:anywhere}
+h1,h2,p{margin:0}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer;font-weight:700}
+button{background:none;border:none;padding:0}
+a:hover,button:hover{opacity:.8}
+svg{width:1.35em;height:1.35em;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+header,nav,.brand,.cta,.actions,.columns,.bar{display:flex;align-items:center}
+header{padding:16px 6%;justify-content:space-between;background:white}
+.brand{font-size:20px;gap:10px;letter-spacing:.06em}
+.brand svg{color:var(--teal);width:36px;height:36px}
+nav{gap:3vw;font-size:14px}
+.cta{background:var(--orange);color:white;border-radius:50px;justify-content:center;gap:10px;line-height:1.5;padding:17px 29px;letter-spacing:.04em;box-shadow:0 4px 0 #973b21}
+nav .cta{padding:11px 22px;background:var(--teal);box-shadow:none}
+.hero{background:var(--cream);position:relative;isolation:isolate;overflow:hidden}
+.art{position:absolute;inset:0 0 0 auto;width:59%;height:100%;object-fit:cover;object-position:50% 51%;mask-image:linear-gradient(90deg,transparent,#000 17%);z-index:-1}
+.copy{padding:5.4vw 0 7vw 8%}
+.kicker{font-weight:bold;color:var(--teal);letter-spacing:.1em;font-size:clamp(14px,1.32vw,24px);display:flex;align-items:center;gap:.8em}
+.kicker:before,.kicker:after{content:"";width:2px;height:1.15em;background:currentColor;transform:rotate(-28deg)}
+.kicker:after{transform:rotate(28deg)}
+h1{font-size:5.48vw;line-height:1.22;letter-spacing:.025em;margin:.24em 0;font-weight:900}
+mark{color:var(--teal);background:linear-gradient(transparent 81%,#ffe395 81% 95%,transparent 95%)}
+.sub{font-size:1.95vw;font-weight:700;letter-spacing:.06em}
+.by{font-size:max(15px,1.17vw);margin:1.25vw 0 2.3vw}
+.by strong{font-size:1.26em;letter-spacing:.12em;margin-left:.6em}
+.actions{gap:18px;font-size:clamp(15px,1.21vw,23px)}
+.secondary{background:white;color:var(--teal);border:1.5px solid;padding:16px 23px;box-shadow:none}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:3.7vw;stroke:none;fill:white}
+.columns,section.inner{max-width:1060px;width:84%;margin:auto;padding:85px 0;gap:9%}
+.columns>div{flex:1;min-width:0}
+.panels{display:flex;gap:10px;transform:rotate(-3deg);position:relative}
+.panels img{width:49%;object-fit:cover;border:5px solid white;outline:2px solid var(--ink);box-shadow:4px 6px 0 #dcebe6}
+.panels img+img{transform:translateY(6%) rotate(5deg)}
+.label{letter-spacing:.17em;color:var(--teal);font-weight:bold;font-size:14px;display:flex;gap:12px;align-items:center}
+.label:before{content:"";width:36px;height:2px;background:currentColor}
+h2{font-size:clamp(25px,2.4vw,40px);line-height:1.55;margin:13px 0 20px}
+p+p{margin-top:1em}
+.textlink{color:var(--teal);border-bottom:2px solid;margin-top:22px;display:inline-block}
+.tint{background:#eff8f4}
+details{border-top:1px solid #b9d7cf;padding:16px 0}
+summary{cursor:pointer;font-size:18px;font-weight:bold;display:flex;align-items:center;gap:22px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";margin-left:auto;color:var(--teal)}
+details[open] summary:after{content:"−"}
+summary span{font-size:14px;color:var(--teal)}
+details p{padding:10px 0 0 4.8em}
+.cover{width:29%;box-shadow:4px 8px 20px #17365433;margin-left:5%}
+#book .cta{margin-top:20px;width:fit-content}
+#gift{background:var(--cream)}
+footer{font-size:13px;padding:40px 8%;text-align:center}
+footer a{display:inline-block;margin-bottom:15px}
+dialog{border:0;border-radius:14px;padding:0;background:white;color:inherit;max-width:98vw;width:min(68vh,660px);max-height:98dvh}
+dialog::backdrop{background:#0a1f32e6}
+body:has(dialog[open]){overflow:hidden}
+.bar{justify-content:space-between;padding:8px 16px;background:white;position:sticky;top:0}
+.bar:last-child{bottom:0;top:auto}
+.bar button{color:var(--teal);padding:5px}
+.bar button:disabled{opacity:.32;cursor:default}
+dialog img{display:block;width:100%;height:min(75dvh,143vw);object-fit:contain}
+@media(max-width:1050px){
+.copy{padding-left:5%}.actions{gap:10px}.actions .cta{padding:13px 15px}.columns,section.inner{width:89%;gap:6%}
+}
+@media(max-width:800px){
+header{padding:12px 5%}.brand{font-size:16px}.brand svg{width:29px}nav a{display:none}nav .cta{padding:9px 16px;font-size:13px}
+.hero{text-align:center}.copy{padding:28px 0 0}.kicker,.actions{justify-content:center}
+h1{font-size:10.5vw}.sub{font-size:4.7vw}.by{margin:8px 0 16px;font-size:14px}
+.art{display:block;position:relative;width:100%;height:min(80vw,480px);margin-top:-12px;object-position:50% 49%;mask-image:linear-gradient(transparent,black 17%)}
+.wave{height:7vw;left:0}.actions{font-size:14px}.actions .cta{padding:13px 4vw;gap:6px}
+.columns,section.inner{width:86%;padding:52px 0}.columns{flex-direction:column;gap:36px;align-items:stretch}.panels{width:92%;margin:0 auto 12px}.panels img{width:48%}
+.cover{width:min(60%,230px);margin:auto}summary{font-size:16px;gap:12px}details p{padding-left:0}
+}
+@media(max-width:360px){.actions .cta{padding:12px 10px}}
+.actions{flex-wrap:wrap}.series{display:inline-block;background:var(--teal);color:white;border-radius:50px;padding:2px 16px;font-size:13px;font-weight:700;margin-top:12px}@media(max-width:800px){.actions{padding:0 4%}.sub{font-size:4.3vw}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:32px}
+.card{background:white;border:1px solid #b9d7cf;border-radius:18px;padding:26px 22px}
+.card h3{font-size:18px;line-height:1.6;margin:8px 0 10px}
+.card p{font-size:14px;line-height:1.9}
+.card .icon{font-size:30px;line-height:1.3}
+.card .num{font-size:13px;font-weight:700;color:var(--teal);letter-spacing:.1em}
+.explain{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center;margin-top:52px}
+.explain figure{margin:0;border:5px solid white;outline:2px solid var(--ink);box-shadow:6px 8px 0 #dcebe6;background:white}
+.explain img{display:block;width:100%;height:auto}
+.explain figcaption{font-size:13px;padding:6px 12px}
+.explain h3{font-size:clamp(20px,1.9vw,26px);color:var(--teal);margin:0 0 12px}
+@media(max-width:800px){.cards,.explain{grid-template-columns:1fr}.explain{gap:28px}}
 </style>
-</head>
-<body>
-<header class="header"><div class="wrap">
- <a class="logo" href="#top" aria-label="トップへ"><span class="logo-name">筆村ジン</span><span class="logo-role">理学療法士が描く<br>医療・介護マンガ</span></a>
- <nav class="nav"><a href="#features">本書の特徴</a><a href="#manga">試し読み</a><a href="#toc">目次</a><a href="#author">著者紹介</a><a class="nav-btn" href="https://www.amazon.co.jp/dp/B0HXF53T1R" target="_blank" rel="noopener noreferrer">Amazonで見る</a></nav>
-</div></header>
+<svg style="display:none" aria-hidden="true"><symbol id="pages" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15"/></symbol><symbol id="gifticon" viewBox="0 0 24 24"><path d="M2 8h20v4H2zM4 12v9h16v-9M12 8v13M12 8C1 8 5-4 12 8c7-12 11 0 0 0"/></symbol></svg>
+<header><a class="brand" href="#top"><svg><use href="#pages"/></svg>筆村ジンの漫画</a>
+<nav><a href="#story">あらすじ</a><a href="#features">本書の特徴</a><a href="#book">書籍情報</a><a href="#gift">読者特典</a><button class="cta read"><svg><use href="#pages"/></svg>試し読み</button></nav></header>
 <main id="top">
-<section class="hero"><div class="wrap">
- <div class="hero-content">
-  <p class="hero-bubble bubble">夜中の電話から、家族の迷いが始まります</p>
-  <h1 class="hero-title">親が転んで骨折したら<br><em class="marker">何から始める？</em></h1>
-  <p class="hero-subtitle">家族のためのリハビリと転びにくい家づくり。一人暮らしの母の転倒・骨折から、痛みへの向き合い方、自宅に戻すかの迷い、夜の廊下の危険、住宅改修の「事前申請」まで。全9話のフルカラー漫画で、家族が知っておきたい流れを追います。</p>
-  <div class="hero-actions"><a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0HXF53T1R" target="_blank" rel="noopener noreferrer">Amazonで本を見る</a><a class="btn btn-line" href="#manga">試し読みを見る</a></div>
-  <div class="hero-badges"><span class="badge-green">マンガでわかる 親が病気になったら 第2巻</span><span class="badge-green">理学療法士・筆村ジン著</span></div>
- </div>
- <div class="hero-visual"><div class="book-cover-wrap"><img class="book-cover-img" src="assets/cover.webp" alt="『親が転んで骨折したら』の表紙。実家の前で並ぶ娘・母・夫のイラスト。"><div class="hero-koma-note"><span>全9話・各話解説つき</span><br><b style="color:var(--green)">フルカラー漫画</b></div></div></div>
-</div></section>
-
-<div class="banner"><div class="wrap"><span class="banner-tag">新刊</span><span>『親が転んで骨折したら』のKindle版を発売しました。</span></div></div>
-
-<section class="problem"><div class="wrap">
- <div class="sec-head"><h2>こんなお悩みはありませんか？</h2><p>突然のことで、ひとりで抱え込んでいませんか？</p></div>
- <div class="problem-cards">
-  <div class="problem-card"><div class="problem-icon">📞</div><h3 class="problem-title">痛がる親に、どう声をかける？</h3><p class="problem-desc">手術の翌日から始まる離床。「かわいそうで休ませたい」気持ちと「動かして大丈夫？」の間で揺れていませんか。</p></div>
-  <div class="problem-card"><div class="problem-icon">🏠</div><h3 class="problem-title">一人暮らしに戻して大丈夫？</h3><p class="problem-desc">自宅か、施設か。迷うときに、まず何を整理して誰に相談すればよいかが見えにくいものです。</p></div>
-  <div class="problem-card"><div class="problem-icon">🔦</div><h3 class="problem-title">手すり工事は、何から？</h3><p class="problem-desc">夜の廊下の危険、住宅改修の順番。張り切ってDIYを始める前に知っておきたいことがあります。</p></div>
- </div>
-</div></section>
-
-<section class="features" id="features"><div class="wrap">
- <div class="sec-head"><h2>本書の3つの特長</h2><p>物語で気持ちをつかみ、解説で要点を整理します。</p></div>
- <div class="features-list">
-  <article class="feature-card"><div class="feature-header"><span class="feature-num">POINT 01</span><h3 class="feature-h3">「帰りたい理由」を<br>真ん中に置いた物語</h3></div><div class="feature-body"><p>母の「夜中に自分の足でトイレへ行きたい」という願いを軸に、佐藤家・井上家と医療・介護の専門職が一歩ずつ整えていく姿を描きます。</p></div></article>
-  <article class="feature-card"><div class="feature-header"><span class="feature-num">POINT 02</span><h3 class="feature-h3">各話の章末に<br>確認ポイントを整理</h3></div><div class="feature-body"><p>漫画のあとに、医師・専門職へ確認したいことや家族の声かけの言い換え例をまとめています。</p></div></article>
-  <article class="feature-card"><div class="feature-header"><span class="feature-num">POINT 03</span><h3 class="feature-h3">住宅改修は<br>「工事の前」に申請</h3></div><div class="feature-body"><p>介護保険の住宅改修で見落としがちな事前申請の流れを、家族の失敗未遂エピソードと一緒に確認できます。</p></div></article>
- </div>
- <div class="explain">
-  <figure class="koma"><img src="assets/explain.webp" alt="第6章のまとめページ。住宅改修の事前申請の順番と確認ポイントが整理されている。" loading="lazy"><figcaption>第6章のまとめページ（一部）</figcaption></figure>
-  <div><h3>漫画で気づいて、解説で確かめる</h3><p>笑える失敗も、胸が詰まる場面も、すべて「このあと何を確認すればいいか」につながるように構成しました。制度の内容は地域や時期で異なるため、本書では確認先も一緒に示しています。</p></div>
- </div>
-</div></section>
-
-<section class="manga-sample" id="manga"><div class="wrap">
- <div class="sec-head"><h2>作中カット・試し読み</h2><p>本編からの一部抜粋です（物語の結末は含みません）。</p></div>
- <div class="manga-grid">
-  <figure class="koma"><img src="assets/koma-4.webp" alt="深夜にスマホの着信を受け、母の転倒を知って驚く娘・真由美。" loading="lazy"><figcaption>第1話　夜中の着信</figcaption></figure>
-  <figure class="koma"><img src="assets/koma-1.webp" alt="救急病院で骨折の説明を受ける場面。" loading="lazy"><figcaption>第1話　救急搬送の夜</figcaption></figure>
-  <figure class="koma"><img src="assets/koma-2.webp" alt="夜の廊下で延長コードに足をかける場面。" loading="lazy"><figcaption>第4話　夜の廊下の点検</figcaption></figure>
-  <figure class="koma"><img src="assets/koma-3.webp" alt="DIY着工前に事前申請を知って止まる場面。" loading="lazy"><figcaption>第6話　事前申請の落とし穴</figcaption></figure>
- </div>
-</div></section>
-
-<section class="toc" id="toc"><div class="wrap">
- <div class="sec-head"><h2>収録内容</h2><p>全9話＋各話解説＋巻末まとめ</p></div>
- <div class="toc-box"><ul class="toc-list">
-<li class="toc-item"><span class="toc-chap">第1話</span><span class="toc-title">夜中の着信、母が転んだ</span></li>
-<li class="toc-item"><span class="toc-chap">第2話</span><span class="toc-title">自宅に帰せるの？それとも…</span></li>
-<li class="toc-item"><span class="toc-chap">第3話</span><span class="toc-title">痛いのに、やるの？</span></li>
-<li class="toc-item"><span class="toc-chap">第4話</span><span class="toc-title">夜の廊下、なりきり大作戦</span></li>
-<li class="toc-item"><span class="toc-chap">第5話</span><span class="toc-title">やりすぎ大掃除と「残したい物」</span></li>
-<li class="toc-item"><span class="toc-chap">第6話</span><span class="toc-title">ちょっと待って、DIYと事前申請！</span></li>
-<li class="toc-item"><span class="toc-chap">第7話</span><span class="toc-title">家屋調査と「手すり1本、靴1足」</span></li>
-<li class="toc-item"><span class="toc-chap">第8話</span><span class="toc-title">「大丈夫」の落とし穴</span></li>
-<li class="toc-item"><span class="toc-chap">第9話</span><span class="toc-title">ただいま、夜のトイレ</span></li>
- </ul></div>
- <p class="note">※本書は創作の物語です。回復の経過は人によって異なります。制度の内容・日数・金額は改正や地域・病院ごとに異なるため、主治医・病院のリハビリ職員・医療ソーシャルワーカー・ケアマネジャー・市区町村の窓口でご確認ください。個別の医療上の助言ではありません。</p>
-</div></section>
-
-<section class="author" id="author"><div class="wrap">
- <div class="sec-head"><h2>著者について</h2></div>
- <div class="author-card">
-  <img class="author-img" src="assets/author.webp" alt="筆村ジン 近影">
-  <div><h3 class="author-name">筆村ジン <small style="font-size:14px;color:var(--sub)">ふでむら じん</small></h3>
-  <ul class="author-tags"><li>理学療法士</li><li>Kindle作家</li></ul>
-  <p class="author-bio">介護老人保健施設で高齢者のリハビリを担当している理学療法士。2004年から臨床現場に立ち、医療・介護の現場を描いたマンガや健康実用書をKindleで出版しています。現場で見てきたことを、親しみやすいマンガと文章で届けています。</p>
-  <a class="author-link" href="https://fudemura-jin.netlify.app/" target="_blank" rel="noopener noreferrer">筆村ジン 公式サイトを見る →</a></div>
- </div>
-</div></section>
-
-<section class="cta-sec"><div class="wrap">
- <h2>親が転んで骨折したら<br>Kindle版 発売中</h2>
- <p>Kindle版（電子書籍）はAmazonでご覧いただけます。</p>
- <table class="spec-table">
-  <tr><th>書名</th><td>親が転んで骨折したら ― 家族のためのリハビリと転びにくい家づくり</td></tr>
-  <tr><th>シリーズ</th><td>マンガでわかる 親が病気になったら 第2巻</td></tr>
-  <tr><th>著者</th><td>筆村ジン</td></tr>
-  <tr><th>形式</th><td>Kindle版（フルカラー漫画・全118ページ）</td></tr>
-  <tr><th>ASIN</th><td>B0HXF53T1R</td></tr>
- </table>
- <a class="btn btn-amazon" href="https://www.amazon.co.jp/dp/B0HXF53T1R" target="_blank" rel="noopener noreferrer" style="font-size:18px;padding:18px 44px">Amazonで本を見る</a>
-</div></section>
-</main>
-<footer class="footer"><div class="wrap">
- <div class="footer-links"><a href="https://fudemura-jin.netlify.app/" target="_blank" rel="noopener noreferrer">筆村ジン 公式サイト</a><a href="https://x.com/fudemura_ai" target="_blank" rel="noopener noreferrer">公式X（@fudemura_ai）</a><a href="https://note.com/ripe_dove7169" target="_blank" rel="noopener noreferrer">公式note</a></div>
- <p class="copyright">© 2026 筆村ジン All Rights Reserved.</p>
-</div></footer>
-
-</body></html>
+<div class="hero">
+<div class="copy">
+<div class="kicker">理学療法士が描く、全9話のフルカラー漫画</div>
+<h1>親が<mark>転んで骨折</mark><br>したら</h1>
+<div class="sub">家族のためのリハビリと転びにくい家づくり</div>
+<p class="by">著・漫画 <strong>筆村ジン</strong></p>
+<div class="actions"><a class="cta" href="https://www.amazon.co.jp/dp/B0HXF53T1R" target="_blank" rel="noopener noreferrer">Amazonで見る ↗</a><button class="cta secondary read"><svg><use href="#pages"/></svg>無料で試し読み</button><a class="cta secondary" href="#gift"><svg><use href="#gifticon"/></svg>読者特典へ</a></div>
+</div>
+<img class="art" src="assets/family.webp" alt="実家の庭先に並ぶ、真由美、杖をついた母の節子、夫の健一。">
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22Q300 -10 720 30T1440 12V60H0Z"/></svg>
+</div>
+<div class="tint"><section class="inner" id="problem">
+<div class="label">お悩み</div><h2>こんなお悩みはありませんか？</h2>
+<p>突然のことで、ひとりで抱え込んでいませんか？</p>
+<div class="cards">
+<div class="card"><div class="icon" aria-hidden="true">📞</div><h3>痛がる親に、どう声をかける？</h3><p>手術の翌日から始まる離床。「かわいそうで休ませたい」気持ちと「動かして大丈夫？」の間で揺れていませんか。</p></div>
+<div class="card"><div class="icon" aria-hidden="true">🏠</div><h3>一人暮らしに戻して大丈夫？</h3><p>自宅か、施設か。迷うときに、まず何を整理して誰に相談すればよいかが見えにくいものです。</p></div>
+<div class="card"><div class="icon" aria-hidden="true">🔦</div><h3>手すり工事は、何から？</h3><p>夜の廊下の危険、住宅改修の順番。張り切ってDIYを始める前に知っておきたいことがあります。</p></div>
+</div></section></div>
+<section id="story" class="columns">
+<div class="panels"><img src="assets/sample-2.webp" alt="救急病院で骨折の説明を受ける真由美と健一"><img src="assets/sample-1.webp" alt="深夜の電話で母の転倒を知る真由美"></div>
+<div><div class="label">あらすじ</div>
+<h2>「お母様がご自宅で転んで…」</h2>
+<p>深夜、佐藤真由美のスマホが鳴る。実家で一人暮らしをする母・節子が転倒し、太ももの付け根を骨折した。手術は無事に終わったものの、母は「もう歩きたくない」と弱気になる。</p>
+<p>痛がる母を励ましていいのか。一人暮らしに戻して大丈夫なのか。迷いながら、家族は母の望む暮らしに向き合っていく。</p>
+<button class="textlink read">第1話「夜中の着信、母が転んだ」の冒頭を読む　→</button></div>
+</section>
+<div class="tint"><section class="inner" id="features">
+<div class="label">本書の特徴</div><h2>本書の3つの特長</h2>
+<p>物語で気持ちをつかみ、解説で要点を整理します。</p>
+<div class="cards">
+<div class="card"><span class="num">POINT 01</span><h3>「帰りたい理由」を<br>真ん中に置いた物語</h3><p>母の「夜中に自分の足でトイレへ行きたい」という願いを軸に、佐藤家・井上家と医療・介護の専門職が一歩ずつ整えていく姿を描きます。</p></div>
+<div class="card"><span class="num">POINT 02</span><h3>各話の章末に<br>確認ポイントを整理</h3><p>漫画のあとに、医師・専門職へ確認したいことや家族の声かけの言い換え例をまとめています。</p></div>
+<div class="card"><span class="num">POINT 03</span><h3>住宅改修は<br>「工事の前」に申請</h3><p>介護保険の住宅改修で見落としがちな事前申請の流れを、家族の失敗未遂エピソードと一緒に確認できます。</p></div>
+</div>
+<div class="explain"><figure class="koma"><img src="assets/explain.webp" alt="第6章のまとめページ。住宅改修の事前申請の順番と確認ポイントが整理されている。" loading="lazy"><figcaption>第6章のまとめページ（一部）</figcaption></figure><div><h3>漫画で気づいて、解説で確かめる</h3><p>笑える失敗も、胸が詰まる場面も、すべて「このあと何を確認すればいいか」につながるように構成しました。制度の内容は地域や時期で異なるため、本書では確認先も一緒に示しています。</p></div></div>
+</section></div>
+<section id="book" class="columns"><img class="cover" src="assets/cover.webp" alt="親が転んで骨折したら 書影" loading="lazy">
+<div><div class="label">書籍情報</div><div class="series">マンガでわかる 親が病気になったら 第2巻</div><h2>親が転んで骨折したら<br><small>家族のためのリハビリと転びにくい家づくり</small></h2>
+<p>筆村ジン 著　｜　Kindle版・全9話</p>
+<p>各話のまとめでは、医師や専門職に確認したいこと、住宅改修の事前申請、家族の声かけの言い換え例などを整理できます。</p>
+<p><a class="cta" href="https://www.amazon.co.jp/dp/B0HXF53T1R" target="_blank" rel="noopener noreferrer">Amazonで見る ↗</a></p></div></section>
+<div id="gift"><section class="inner"><div class="label"><svg><use href="#gifticon"/></svg>読者特典</div>
+<h2>実家の転倒ハザード＆退院前質問シート</h2>
+<p>実家の危ない場所の確認と、退院前に聞きたいことを整理するためのシートです。本書に記載の合言葉で受け取れます。</p>
+<p><a class="textlink" href="https://fudemura-jin.netlify.app/korobi/">読者プレゼントの受け取りページ ↗</a></p>
+</section></div></main>
+<footer><a href="https://fudemura-jin.netlify.app/">筆村ジン 公式サイト ↗</a>
+<p>登場人物と出来事は創作です。回復の経過には個人差があります。制度の内容は地域や時期で異なります。個別の診断や治療については担当の医療者にご相談ください。</p>
+<p>© 筆村ジン</p></footer>
+<dialog aria-label="第1話の試し読み">
+<div class="bar"><strong>第1話　夜中の着信、母が転んだ</strong><button id="closeReader">閉じる ×</button></div>
+<img id="page" alt="">
+<div class="bar"><button id="prev">← 前へ</button><span aria-live="polite" id="counter"></span><button id="next">次へ →</button></div>
+</dialog>
+<script>
+const $=s=>document.querySelector(s), reader=$('dialog'),page=$('#page');
+const descriptions=['深夜、真由美のスマホに着信が入り、母が自宅で転んだと知らされる。','救急病院で太ももの付け根の骨折と説明を受け、家族は手術をお願いする。','翌朝の病室。母は「痛いし、もう歩きたくない」と弱音をこぼす。','安静が必要だと考える家族の前に、理学療法士が現れる。','今日からベッドの端に座ると聞き、驚く家族。'];
+let n=0,start;
+function show(i){
+ n=Math.max(0,Math.min(i,descriptions.length-1));
+ page.src='assets/sample-'+(n+1)+'.webp';page.alt=descriptions[n];
+ $('#counter').textContent=(n+1)+' / '+descriptions.length;
+ $('#prev').disabled=!n;$('#next').textContent=n===4?'試し読みを終える':'次へ →';
+}
+document.querySelectorAll('.read').forEach(b=>b.onclick=()=>{show(0);reader.showModal()});
+$('#closeReader').onclick=()=>reader.close();
+$('#prev').onclick=()=>show(n-1);
+$('#next').onclick=()=>n===4?reader.close():show(n+1);
+reader.onkeydown=e=>{if(e.key==='ArrowRight')show(n+1);if(e.key==='ArrowLeft')show(n-1)};
+page.ontouchstart=e=>start=e.touches[0].clientX;
+page.ontouchend=e=>{const dx=e.changedTouches[0].clientX-start;if(Math.abs(dx)>55)show(n-Math.sign(dx))};
+</script>
+</html>
